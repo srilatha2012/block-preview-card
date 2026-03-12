@@ -26,7 +26,7 @@ Through this project, I practiced:
  - recreating designs from a reference
 
 ## Live Links
-- [GitHub Pages](https://pages.github.com/)
+- [GitHub Pages] https://github.com/srilatha2012/block-preview-card.git
 
 ## Acknowledgments
 Challenge by Frontend Mentor
